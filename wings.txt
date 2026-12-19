@@ -1,1 +1,1 @@
-b84b4972-a3f0-463d-98c5-65729938c9c2 = demon,items
+b84b4972-a3f0-463d-98c5-65729938c9c2 = demon,moon,cape,trail,crystal,bracelets,halo,horns,crown
